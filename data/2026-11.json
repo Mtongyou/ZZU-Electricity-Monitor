@@ -1,0 +1,42 @@
+[
+  {
+    "time": "11-27 22:26:41",
+    "light_Balance": 128.75,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "11-28 07:54:49",
+    "light_Balance": 127.75,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "11-28 14:27:13",
+    "light_Balance": 127.75,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "11-29 00:39:05",
+    "light_Balance": 123.75,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "11-29 09:02:39",
+    "light_Balance": 122.75,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "11-29 20:58:15",
+    "light_Balance": 121.75,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "11-30 06:28:54",
+    "light_Balance": 119.75,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "11-30 14:23:38",
+    "light_Balance": 119.75,
+    "ac_Balance": -8.94
+  }
+]
