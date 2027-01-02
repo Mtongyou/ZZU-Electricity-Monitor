@@ -1,0 +1,152 @@
+[
+  {
+    "time": "12-24 07:57:12",
+    "light_Balance": 12.25,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-24 13:29:42",
+    "light_Balance": 12.25,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-24 23:27:47",
+    "light_Balance": 9.25,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-25 05:02:12",
+    "light_Balance": 61.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-25 12:45:44",
+    "light_Balance": 61.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-25 23:29:28",
+    "light_Balance": 59.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-26 05:07:35",
+    "light_Balance": 57.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-26 12:42:45",
+    "light_Balance": 57.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-26 22:41:59",
+    "light_Balance": 55.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-27 03:56:25",
+    "light_Balance": 53.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-27 07:26:21",
+    "light_Balance": 53.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-27 12:29:44",
+    "light_Balance": 53.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-27 23:05:34",
+    "light_Balance": 50.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-28 04:23:15",
+    "light_Balance": 49.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-28 12:55:01",
+    "light_Balance": 48.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-29 02:35:47",
+    "light_Balance": 45.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-29 10:46:45",
+    "light_Balance": 45.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-29 20:00:43",
+    "light_Balance": 43.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-30 06:00:39",
+    "light_Balance": 40.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-30 13:03:40",
+    "light_Balance": 40.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-30 23:57:50",
+    "light_Balance": 37.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-31 05:48:46",
+    "light_Balance": 35.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-31 13:08:03",
+    "light_Balance": 35.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "12-31 23:59:59",
+    "light_Balance": 30.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "01-01 05:49:48",
+    "light_Balance": 29.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "01-01 13:31:14",
+    "light_Balance": 29.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "01-02 00:23:43",
+    "light_Balance": 25.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "01-02 09:05:11",
+    "light_Balance": 24.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "01-02 19:06:19",
+    "light_Balance": 22.45,
+    "ac_Balance": -8.94
+  },
+  {
+    "time": "01-03 01:55:24",
+    "light_Balance": 19.45,
+    "ac_Balance": -8.94
+  }
+]
